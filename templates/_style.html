@@ -10,7 +10,7 @@
     --navy:#0A2463;
     --navy-deep:#061638;
     --cream:#FFF4DE;
-    --paper:#FBF6EA;
+    --paper:#F6F6F6;
     --orange:#FF7A2F;
     --blue:#1D4ED8;
     --blue-dark:#1E3A8A;
@@ -411,6 +411,8 @@
      Brand lives in the frame: header, section titles, big numbers, footer.
      Status colours (green/yellow/red) keep their meaning and are untouched. */
   body{background:var(--paper);}
+  /* on the light grey page, note boxes and the summary sit on white so they still read as boxes */
+  .callout,.summary-box,.lede{background:#fff;border:1px solid var(--border);}
   header.hero{position:relative;overflow:hidden;
     background:radial-gradient(130% 120% at 10% 20%, #1B3F98 0%, var(--navy) 55%, var(--navy-deep) 100%);}
   header.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;
