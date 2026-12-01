@@ -118,13 +118,13 @@
   .zip-row a{display:inline-block;font-weight:700;}
 
   /* ======================= Night Game look ======================= */
-  :root{--ng-navy:#0A2463;--ng-deep:#061638;--cream:#FFF4DE;--cream-card:#FFF8EA;--orange:#FF7A2F;--ink:#0B1530;
+  :root{--ng-navy:#0A2463;--ng-deep:#061638;--cream:#FFFFFF;--cream-card:#FFFFFF;--orange:#FF7A2F;--ink:#0B1530;
     --success-text:#0E7A4A;--warning-text:#7A4100;--warning-bg:#FFF7CD;--success-bg:#E9FCD4;}
   body{background:var(--ng-navy);}
   svg.defs{position:absolute;width:0;height:0;overflow:hidden;}
   .ng-wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
-  .ng-hero{--m-ball:#FFF4DE;--m-cap:#FF7A2F;--m-cap-dark:#C9551A;--m-shoe:#FF7A2F;--m-stitch:#1D4ED8;--m-ink:#0B1530;--m-accent:#1D4ED8;
-    position:relative;overflow:hidden;color:#E9E2D2;
+  .ng-hero{--m-ball:#FFFFFF;--m-cap:#FF7A2F;--m-cap-dark:#C9551A;--m-shoe:#FF7A2F;--m-stitch:#1D4ED8;--m-ink:#0B1530;--m-accent:#1D4ED8;
+    position:relative;overflow:hidden;color:#E3E8F2;
     background:radial-gradient(120% 80% at 10% 30%, #1B3F98 0%, #0A2463 55%, #061638 100%);}
   .ng-hero .grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;z-index:0;
     background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");}
@@ -132,12 +132,12 @@
   @media (min-width:900px){.ng-hero .ng-wrap{grid-template-columns:1fr 1fr;min-height:700px;align-items:center;padding-top:0;}}
   .ng-title{margin:0;line-height:0;}
   .ng-hero .wordmark{width:min(520px,100%);height:auto;display:block;}
-  .ng-hero .lead{font-size:1.12rem;max-width:470px;color:#E9E2D2;margin:14px 0 24px;}
+  .ng-hero .lead{font-size:1.12rem;max-width:470px;color:#E3E8F2;margin:14px 0 24px;}
   .ng-hero .ctas{display:flex;gap:12px;flex-wrap:wrap;}
   .ng-hero .btn{display:inline-flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;font-size:1rem;}
   .ng-hero .btn.primary{background:var(--primary);color:#fff;box-shadow:0 0 0 3px var(--cream) inset, 0 10px 24px -8px #000;}
   .ng-hero .btn.primary:hover{background:#2C5CF0;}
-  .ng-hero .btn.ghost{color:var(--cream);border:2px solid #FFF4DE88;}
+  .ng-hero .btn.ghost{color:var(--cream);border:2px solid #FFFFFF88;}
   .ng-hero .btn.ghost:hover{border-color:var(--cream);background:#ffffff12;}
   .ng-hero .btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px;}
   .ng-hero .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:640px;overflow:hidden;
@@ -174,7 +174,7 @@
   /* same column as the step cards below, so heading and cards share a left edge */
   .section-head{max-width:640px;padding:48px 16px 22px;}
   .section-head h2{font:400 clamp(1.6rem,4vw,2.3rem)/1.05 "Bowlby One",sans-serif;color:var(--cream);margin:0 0 8px;text-wrap:balance;}
-  .section-head p{color:#C9C3B4;margin:0;}
+  .section-head p{color:#BFC8DA;margin:0;}
 
   /* steps: cream cards on navy, centered under the left-aligned heading */
   .step{background:#fff;border:0;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);}
@@ -184,7 +184,7 @@
   .filedrop:hover{background:#EFF2F6;}
   .filedrop.dragover{background:var(--primary-lighter);border-color:var(--primary);}
   .modes label{background:#F6F6F6;}
-  footer{color:#C9C3B4;}
+  footer{color:#BFC8DA;}
 </style>
 </head>
 <body>
@@ -259,7 +259,7 @@
         <!-- hand-drawn wordmark with drips -->
         <h1 class="ng-title"><svg class="wordmark" viewBox="0 0 520 250" role="img" aria-label="Dugout Data">
           <g filter="url(#wobble)">
-            <text x="8" y="100" font-family="Bowlby One" font-size="96" fill="#FFF4DE" letter-spacing="2" id="e-dugout">DUGOUT</text>
+            <text x="8" y="100" font-family="Bowlby One" font-size="96" fill="#FFFFFF" letter-spacing="2" id="e-dugout">DUGOUT</text>
             <text x="10" y="200" font-family="Bowlby One" font-size="96" fill="#FF7A2F" letter-spacing="2" id="e-data">DATA</text>
           </g>
           <use id="e-mascot" href="#mascot" x="306" y="118" width="74" height="92"/>
@@ -271,7 +271,7 @@
         <div class="col one" data-speed="-0.35">
           <div class="tile cream"><svg viewBox="0 0 120 30" style="width:84%;color:#0B1530;transform:rotate(-30deg)"><use href="#bat"/></svg></div>
           <div class="mini"><div class="top"><span class="name">Strikeout Rate (K%)</span><span><div class="num">18.2%</div><span class="badge reliable">RELIABLE</span></span></div><p>12 strikeouts out of 66 trips to the plate.</p><p>The player is <span class="tier-mid">right around the middle</span> among the team's regulars.</p><div class="dots sm" aria-hidden="true"><i style="left:6%"></i><i style="left:15%"></i><i style="left:24%"></i><i style="left:32%"></i><i style="left:41%"></i><i class="me" style="left:50%"></i><i style="left:59%"></i><i style="left:68%"></i><i style="left:76%"></i><i style="left:85%"></i><i style="left:94%"></i></div></div>
-          <div class="tile blue short"><svg viewBox="0 0 100 100" style="width:60%;color:#FFF4DE"><use href="#burst"/></svg><svg viewBox="0 0 60 60" style="position:absolute;width:30%;color:#0B1530"><use href="#ball"/></svg></div>
+          <div class="tile blue short"><svg viewBox="0 0 100 100" style="width:60%;color:#FFFFFF"><use href="#burst"/></svg><svg viewBox="0 0 60 60" style="position:absolute;width:30%;color:#0B1530"><use href="#ball"/></svg></div>
           <div class="mini"><div class="top"><span class="name">Batting Average</span><span><div class="num">.286</div><span class="badge reliable">RELIABLE</span></span></div><p>16 hits in 56 at-bats.</p><p>The player is <span class="tier-good">above the middle</span> among the team's regulars.</p><div class="dots sm" aria-hidden="true"><i style="left:6%"></i><i style="left:15%"></i><i style="left:24%"></i><i style="left:32%"></i><i style="left:41%"></i><i style="left:50%"></i><i style="left:59%"></i><i class="me" style="left:68%"></i><i style="left:76%"></i><i style="left:85%"></i><i style="left:94%"></i></div></div>
         </div>
         <div class="col two" data-speed="0.3">
