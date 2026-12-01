@@ -171,7 +171,8 @@
   [data-speed]{will-change:transform;}
   @media (prefers-reduced-motion: reduce){ [data-speed]{transform:none !important;} }
 
-  .section-head{padding-top:48px;padding-bottom:22px;}
+  /* same column as the step cards below, so heading and cards share a left edge */
+  .section-head{max-width:640px;padding:48px 16px 22px;}
   .section-head h2{font:400 clamp(1.6rem,4vw,2.3rem)/1.05 "Bowlby One",sans-serif;color:var(--cream);margin:0 0 6px;}
   .section-head p{color:#C9C3B4;margin:0;}
 
